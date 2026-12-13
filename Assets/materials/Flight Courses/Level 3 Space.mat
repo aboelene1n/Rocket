@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Level 3 Space
+  m_Shader: {fileID: 4800000, guid: 1e665462a3bb3df4c91d4367aa05eed4, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Seed: 6.8
+    m_Colors:
+    - _Dust: {r: 0.22745098, g: 0.34901962, b: 0.39215687, a: 1}
+    - _Orbit: {r: 0.67, g: 0.73, b: 0.088, a: 0}
+    - _Sky: {r: 0.078431375, g: 0.14117648, b: 0.18039216, a: 1}
+    - _World: {r: 0.6156863, g: 0.7411765, b: 0.89411765, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
